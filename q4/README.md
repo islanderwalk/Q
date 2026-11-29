@@ -1,5 +1,7 @@
 # ARGUS｜Threads 爬蟲：40 萬帳號、每天 4 輪
 
+[ARGUS 專案總覽](../README.md) · [模組設計摘要](../shared/docs/design-summary.md#q4)
+
 > 一句話：每天從 40 萬個公開 Threads 帳號各抓最新 10 篇貼文（URL、全文、發佈時間），不登入，用 GraphQL 分頁查詢加住宅輪替代理；這個模組負責把請求量、防封與代理成本估出來，並用小規模實測驗證。
 
 依類型分資料夾。`q4/architecture/` 是用 HTML+SVG 畫、再以 Playwright 渲染的架構圖；`q4/evidence/` 是用 Playwright 打開 Threads 公開頁的截圖（未登入）。設計摘要與逐條驗證見 `q4/design/` 的 [`threads_q4_result.txt`](design/threads_q4_result.txt) 與 [`threads_q4_verification.md`](design/threads_q4_verification.md)。

@@ -1,5 +1,7 @@
 # ARGUS｜新指標上線
 
+[ARGUS 專案總覽](../README.md) · [模組設計摘要](../shared/docs/design-summary.md#q5)
+
 > 一句話：在 ARGUS 上補上 Instagram Reels 觀看數與 Threads 轉發數，並估算全鏈路的工時與上線日程。
 
 ## 情境與限制

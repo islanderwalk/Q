@@ -1,5 +1,7 @@
 # ARGUS｜FB 貼文搜尋：100 萬則貼文的容量估算與選型
 
+[ARGUS 專案總覽](../README.md) · [模組設計摘要](../shared/docs/design-summary.md#q2)
+
 > 一句話：這個模組估算 100 萬則 Facebook 粉絲頁貼文放進 Postgres 16 要占多少空間，並決定中文全文索引的做法；最後選 Cloud SQL PostgreSQL 加 pg_bigm，數字已用 Postgres 16 實測驗證。
 
 ## 情境與限制

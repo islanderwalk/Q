@@ -1,3 +1,9 @@
+# ARGUS 輿情分析
+
+ARGUS 整合 Facebook、Instagram、Threads、YouTube、PTT 與新聞媒體的公開內容，讓使用者依來源與日期比較熱門詞，也能在同一批文章上對照新舊斷詞字典的結果。
+
+在本機 Docker 環境的約 42.5 萬筆測試語料中，新增一個詞只需重算命中的 22,271 筆，8.56 秒完成。回補進度記錄在 PostgreSQL，查詢 p95 延遲超過門檻時會自動降速。[量測環境與結果](q6/stack/RESULTS.md) · [單次回補的原始紀錄](q6/stack/results/backfill/41_targeted_rerun_r5.log)
+
 <a href="https://claude.ai/artifact/Bg2W8o5WkhVLpniJTXtRPm">
   <img src="shared/architecture/readme-hero.png" width="100%" alt="點我開啟 ARGUS 互動架構圖：一張整合架構圖，加上六個模組各一頁（情境、瓶頸、解法、資料流、實測佐證）">
 </a>
@@ -6,10 +12,6 @@
   <a href="https://claude.ai/artifact/Bg2W8o5WkhVLpniJTXtRPm"><b>點我開啟互動架構圖 →</b></a><br>
   一張整合架構圖，加上六個模組各一頁（情境、瓶頸、解法、資料流、實測佐證）
 </p>
-
-## ARGUS 社群輿情情蒐平台
-
-ARGUS 是我的 side project：六個渠道（Facebook、Instagram、Threads、YouTube、PTT 論壇、新聞媒體）的爬取、搜尋、斷詞、指標。程式、實跑紀錄、截圖都在這個 repo 裡。
 
 ## 六個模組
 
